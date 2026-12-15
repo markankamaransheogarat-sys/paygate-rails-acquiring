@@ -12,7 +12,7 @@ gem "grape", "~> 4.1"
 gem "grape-entity", "~> 1.0"
 
 # Dry-rb ecosystem (contracts, railway monads, immutable structs)
-gem "dry-validation", "~> 1.10"
+gem "dry-validation", "~> 1.12"
 gem "dry-monads", "~> 1.6"
 gem "dry-initializer", "~> 3.1"
 gem "dry-struct", "~> 1.6"
