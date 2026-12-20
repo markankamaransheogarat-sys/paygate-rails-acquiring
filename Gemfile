@@ -18,7 +18,7 @@ gem "dry-initializer", "~> 3.1"
 gem "dry-struct", "~> 1.6"
 
 # HTTP client for PSP adapters & Telegram Bot API
-gem "faraday", "~> 2.0"
+gem "faraday", "~> 2.16"
 
 # Use Kredis to get higher-level data types in Redis [https://github.com/rails/kredis]
 # gem "kredis"
